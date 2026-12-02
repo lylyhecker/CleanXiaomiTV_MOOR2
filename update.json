@@ -1,8 +1,8 @@
 {
-    "packageName":  "com.majnioui.cleanxiaomitv",
-    "versionCode":  21,
-    "versionName":  "1.1.10",
-    "apkUrl":  "https://github.com/lylyhecker/CleanXiaomiTV_MOOR2/releases/download/v1.1.10/CleanXiaomiTV_MOOR2.apk",
-    "sha256":  "eb0ae89a9c9fb1615cae2334542b5cc529afec32cc60e19810e44fd2c5a949f4",
-    "notes":  "MOOR2 v1.1.10 - Liquid Glass Control Center v18"
+  "packageName": "com.majnioui.cleanxiaomitv",
+  "versionCode": 22,
+  "versionName": "1.1.11",
+  "apkUrl": "https://github.com/lylyhecker/CleanXiaomiTV_MOOR2/releases/download/v1.1.11/CleanXiaomiTV_MOOR2.apk",
+  "sha256": "3fd8180bd2125a1b4b06ef7b07d272f280dc58f9bf5931ff2cc5fe9f12eedd44",
+  "notes": "CleanXiaomiTV MOOR2 1.1.11"
 }
